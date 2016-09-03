@@ -22,6 +22,10 @@ The design is in two parts:
 - "Finley", a simple Lisp variant for the purpose of Hearthstone.
 - "Soot", the game rule and card implementations in Finley
 
+## hearthstone.entities
+
+The python-hearthstone library now implements generic Hearthstone entity logic. Moving the core entity logic from fireplace to there would make fireplace only deal with the game logic, rather than the game's tree and tags. This would make it much easier to move entity objects around between HSReplay, Power.log, Fireplace and whatever else uses that library.
+
 ## Cython
 
 Rewriting the computing-heavy parts of the simulator in Cython to improve performance.
