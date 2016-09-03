@@ -1,4 +1,4 @@
-The following is the 4-point plan discussed with @smallnamespace. We want to get to all four items for "Fireplace 2.0". It's ambitious, but it'll also result in an extremely powerful framework for Hearthstone simulation.
+The following is the 5-point plan discussed with @smallnamespace. We want to get to the first four items for "Fireplace 2.0". It's ambitious, but it'll also result in an extremely powerful framework for Hearthstone simulation.
 
 
 ## Game Ticks
