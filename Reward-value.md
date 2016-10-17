@@ -48,41 +48,46 @@ Total value: **135 gold, 10.625 dust**
 
 * 1 pack = 100 gold
 * 45-60 gold = 52.5 gold
-* ...
+* 1 of ...
 
 ### 6 wins
 
 * 1 pack = 100 gold
 * 75-85 gold = 80 gold
-* ...
+* 1 of ...
 
 ### 7 wins
 
 * 1 pack = 100 gold
 * 150-160 gold = 155 gold
-* ...
+* 1 of ...
 
-### 5 wins
-
-* 1 pack = 100 gold
-* ...
-
-### 5 wins
+### 8 wins
 
 * 1 pack = 100 gold
-* ...
+* 150-160 gold = 155 gold
+* 2 of ...
 
-### 5 wins
-
-* 1 pack = 100 gold
-* ...
-
-### 5 wins
+### 9 wins
 
 * 1 pack = 100 gold
-* ...
+* 150 - 165 gold = 157.5 gold
+* 2 of ...
 
-### 5 wins
+### 10 wins
 
 * 1 pack = 100 gold
+* 150-185 gold = 167.5 gold
+* 2 of ...
+
+### 11 wins
+
+* 1 pack = 100 gold
+* 195-210 gold = 202.5 gold
+* ...
+
+### 12 wins
+
+* 1 pack = 100 gold
+* 215-235 gold = 225 gold
 * ...
