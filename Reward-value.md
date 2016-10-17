@@ -2,7 +2,7 @@ https://hearthstone.gamepedia.com/Arena
 
 We first convert all card packs to gold, and all cards to their dust value. The final result is a tuple of (gold, dust).
 
-For reward pools, we take all possible rewards, normalize their ranges to the mean average, divide each possible reward by the total amount of possible rewards (assuming even distribution of all rewards and ranges).
+For reward pools, we take all possible rewards, normalize their ranges to the mean average, divide each possible reward by the total amount of possible rewards (assuming even distribution of all rewards and ranges) and multiply that final amount by the number of picks.
 
 In order to convert random "golden or regular" card to its dust value, we also assume an even distribution between golden and regular, and assign it the mean of the dust value of both the golden and regular versions. (Those are noted as `grcard`)
 
@@ -100,6 +100,11 @@ Total value: **280 gold, 9.5 dust**
 * 1 pack = 100 gold
 * 150-160 gold = 155 gold
 * 2 of 20-45 gold, 20-25 dust, 1 common grcard, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
+ * = 2 of 32.5 gold, 22.5 dust, 27.5 dust, 60 dust, 250 dust, 1000 dust
+  - = 2x(5.42 gold, 3.75 dust, 4.58 dust, 10 dust, 41.7 dust, 166.7 dust)
+   - = 10.84 gold, 453.46 dust
+
+Total value: **265 gold, 453.46 dust**
 
 
 ### 9 wins
@@ -107,6 +112,11 @@ Total value: **280 gold, 9.5 dust**
 * 1 pack = 100 gold
 * 150 - 165 gold = 157.5 gold
 * 2 of 20-120 gold, 20-50 dust, 1 common grcard, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
+ * = 2 of 70 gold, 35 dust, 27.5 dust, 60 dust, 250 dust, 1000 dust
+  - = 2x(11.67 gold, 5.83 dust, 4.58 dust, 10 dust, 41.7 dust, 166.7 dust)
+   - = 23.34 gold, 457.62 dust
+
+Total value: **280.84 gold, 457.62 dust**
 
 
 ### 10 wins
