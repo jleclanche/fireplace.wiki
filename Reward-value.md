@@ -46,33 +46,54 @@ Total value: **130 gold, 14 dust**
 * 25-35 gold = 30 gold
 * 1 of 20-25 gold, 20-25 dust, 1 common card, 1 rare card, 1 card pack
  * = 1 of 22.5 gold, 22.5 dust, 5 dust, 20 dust, 100 gold
-  * = 4.5 gold, 4.5 dust, 1 dust, 4 dust, 20 gold
+  - = 4.5 gold, 4.5 dust, 1 dust, 4 dust, 20 gold
 
 Total value: **154.5 gold, 9.5 dust**
+
 
 ### 4 wins
 
 * 1 pack = 100 gold
 * 40-60 gold = 50 gold
 * 1 of 20-30 gold, 20-25 dust, 1 common card, 1 rare card, 1 card pack
+ * = 1 of 25 gold, 22.5 dust, 5 dust, 20 dust, 100 gold
+  - = 5 gold, 4.5 dust, 1 dust, 4 dust, 20 gold
+
+Total value: **175 gold, 9.5 dust**
+
 
 ### 5 wins
 
 * 1 pack = 100 gold
 * 45-60 gold = 52.5 gold
 * 1 of 45-60 gold, 45-60 dust, 1 common card, 1 rare card, 1 card pack
+ * = 1 of 52.5 gold, 52.5 dust, 5 dust, 20 dust, 100 gold
+  - = 10.5 gold, 10.5 dust, 1 dust, 4 dust, 20 gold
+
+Total value: **183 gold, 15.5 dust**
+
 
 ### 6 wins
 
 * 1 pack = 100 gold
 * 75-85 gold = 80 gold
 * 1 of 45-60 gold, 45-60 dust, 1 common card, 1 rare card, 1 card pack
+ * = 1 of 52.5 gold, 52.5 dust, 5 dust, 20 dust, 100 gold
+  - = 10.5 gold, 10.5 dust, 1 dust, 4 dust, 20 gold
+
+Total value: **210.5 gold, 15.5 dust**
+
 
 ### 7 wins
 
 * 1 pack = 100 gold
 * 150-160 gold = 155 gold
 * 1 of 20-30 gold, 20-25 dust, 1 common card, 1 rare card, 1 card pack
+ * = 1 of 25 gold, 22.5 dust, 5 dust, 20 dust, 100 gold
+  - = 5 gold, 4.5 dust, 1 dust, 4 dust, 20 gold
+
+Total value: **280 gold, 9.5 dust**
+
 
 ### 8 wins
 
@@ -80,11 +101,13 @@ Total value: **154.5 gold, 9.5 dust**
 * 150-160 gold = 155 gold
 * 2 of 20-45 gold, 20-25 dust, 1 common grcard, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
 
+
 ### 9 wins
 
 * 1 pack = 100 gold
 * 150 - 165 gold = 157.5 gold
 * 2 of 20-120 gold, 20-50 dust, 1 common grcard, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
+
 
 ### 10 wins
 
