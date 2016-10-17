@@ -4,6 +4,10 @@ We first convert all card packs to gold, and all cards to their dust value. The 
 
 For reward pools, we take all possible rewards, normalize their ranges to the mean average, divide each possible reward by the total amount of possible rewards (assuming even distribution of all rewards and ranges).
 
+In order to convert random "golden or regular" card to its dust value, we also assume an even distribution between golden and regular, and assign it the mean of the dust value of both the golden and regular versions. (Those are noted as `grcard`)
+
+**All values here are approximation because we do not know the exact probabilities of each reward pool**
+
 ## Arena
 
 ### 0 wins
@@ -30,6 +34,10 @@ Total value: **135 gold, 10.625 dust**
 
 * 1 pack = 100 gold
 * 1 of 40-60 gold, 40-50 dust, 1 common card, 1 rare card, 1 card pack
+ * = 1 of 50 gold, 45 dust, 5 dust, 20 dust, 100 gold
+  * = 10 gold + 9 dust + 1 dust + 4 dust + 20 gold
+
+Total value: **130 gold, 14 dust**
 
 
 ### 3 wins
@@ -37,6 +45,10 @@ Total value: **135 gold, 10.625 dust**
 * 1 pack = 100 gold
 * 25-35 gold = 30 gold
 * 1 of 20-25 gold, 20-25 dust, 1 common card, 1 rare card, 1 card pack
+ * = 1 of 22.5 gold, 22.5 dust, 5 dust, 20 dust, 100 gold
+  * = 4.5 gold, 4.5 dust, 1 dust, 4 dust, 20 gold
+
+Total value: **154.5 gold, 9.5 dust**
 
 ### 4 wins
 
@@ -48,46 +60,46 @@ Total value: **135 gold, 10.625 dust**
 
 * 1 pack = 100 gold
 * 45-60 gold = 52.5 gold
-* 1 of ...
+* 1 of 45-60 gold, 45-60 dust, 1 common card, 1 rare card, 1 card pack
 
 ### 6 wins
 
 * 1 pack = 100 gold
 * 75-85 gold = 80 gold
-* 1 of ...
+* 1 of 45-60 gold, 45-60 dust, 1 common card, 1 rare card, 1 card pack
 
 ### 7 wins
 
 * 1 pack = 100 gold
 * 150-160 gold = 155 gold
-* 1 of ...
+* 1 of 20-30 gold, 20-25 dust, 1 common card, 1 rare card, 1 card pack
 
 ### 8 wins
 
 * 1 pack = 100 gold
 * 150-160 gold = 155 gold
-* 2 of ...
+* 2 of 20-45 gold, 20-25 dust, 1 common grcard, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
 
 ### 9 wins
 
 * 1 pack = 100 gold
 * 150 - 165 gold = 157.5 gold
-* 2 of ...
+* 2 of 20-120 gold, 20-50 dust, 1 common grcard, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
 
 ### 10 wins
 
 * 1 pack = 100 gold
 * 150-185 gold = 167.5 gold
-* 2 of ...
+* 2 of 65-125 gold, 65-95 dust, 1 common golden, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
 
 ### 11 wins
 
 * 1 pack = 100 gold
 * 195-210 gold = 202.5 gold
-* ...
+* 2 of 70-180 gold, 60-95 dust, 1 common golden, 1 rare grcard, 1 epic grcard, 1 legendary grcard, 1 card pack
 
 ### 12 wins
 
 * 1 pack = 100 gold
 * 215-235 gold = 225 gold
-* ...
+* 3 of 25-185 gold, 1 common golden, 1 rare golden, 1 epic grcard, 1 legendary grcard, 1 card pack
