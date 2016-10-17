@@ -15,7 +15,7 @@ In order to convert random "golden or regular" card to its dust value, we also a
 * 1 pack = 100 gold
 * 1 of 25-40 gold, 25-40 dust, 1 common card
  * = 1 of 32.5 gold, 32.5 dust, 5 dust
-  * = 10.83 gold + 10.83 dust + 1.7 dust
+  - = 10.83 gold + 10.83 dust + 1.7 dust
 
 Total value: **110.83 gold, 12.53 dust**
 
@@ -25,7 +25,7 @@ Total value: **110.83 gold, 12.53 dust**
 * 1 pack = 100 gold
 * 1 of 30-50 gold, 25-50 dust, 1 common card, 1 card pack
  * = 1 of 40 gold, 37.5 dust, 5 dust, 100 gold
-  * = 10 gold + 9.375 dust + 1.25 dust + 25 gold
+  - = 10 gold + 9.375 dust + 1.25 dust + 25 gold
 
 Total value: **135 gold, 10.625 dust**
 
@@ -35,7 +35,7 @@ Total value: **135 gold, 10.625 dust**
 * 1 pack = 100 gold
 * 1 of 40-60 gold, 40-50 dust, 1 common card, 1 rare card, 1 card pack
  * = 1 of 50 gold, 45 dust, 5 dust, 20 dust, 100 gold
-  * = 10 gold + 9 dust + 1 dust + 4 dust + 20 gold
+  - = 10 gold + 9 dust + 1 dust + 4 dust + 20 gold
 
 Total value: **130 gold, 14 dust**
 
