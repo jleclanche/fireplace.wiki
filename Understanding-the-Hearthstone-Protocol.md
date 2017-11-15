@@ -1,4 +1,4 @@
-** Update 2017-11-14: A more thorough article is available [here](https://hearthsim.info/docs/gamestate-protocol/). **
+**Update 2017-11-14: A more thorough and up-to-date article is available [here](https://hearthsim.info/docs/gamestate-protocol/).**
 
 
 The Hearthstone protocol is protobuf-based. For the decompiled protos, see the [hs-proto repository](https://github.com/hearthsim/hs-proto).
