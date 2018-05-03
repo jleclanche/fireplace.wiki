@@ -23,12 +23,6 @@ Create a `log.config` file in the folder `~/Library/Preferences/Blizzard/Hearths
 * Put the following text in the file
 
 ```ini
-[Achievements]
-LogLevel=1
-FilePrinting=true
-ConsolePrinting=true
-ScreenPrinting=false
-
 [Power]
 LogLevel=1
 FilePrinting=true
@@ -61,21 +55,7 @@ Every time you re-open Hearthstone, Power.log will be erased and started from sc
 
 ### Achievements.log: Log card pack openings
 
-With the Achievements logger enabled, whenever you gain a card, that will be logged to the `Achievements.log` file. It is therefore possible to track which cards have been opened in a card pack or after an arena run. For example, opening a classic and a GVG card pack:
-
-```
-D 14:34:46.6134320 NotifyOfCardGained: [name=Shadow Madness cardId=EX1_334 type=ABILITY] [CardFlair: Premium=GOLDEN] 2
-D 14:34:46.6147410 NotifyOfCardGained: [name=Coldlight Oracle cardId=EX1_050 type=MINION] [CardFlair: Premium=STANDARD] 3
-D 14:34:46.6157700 NotifyOfCardGained: [name=Knife Juggler cardId=NEW1_019 type=MINION] [CardFlair: Premium=STANDARD] 3
-D 14:34:46.6167030 NotifyOfCardGained: [name=Lightning Storm cardId=EX1_259 type=ABILITY] [CardFlair: Premium=STANDARD] 3
-D 14:34:46.6175550 NotifyOfCardGained: [name=Young Dragonhawk cardId=CS2_169 type=MINION] [CardFlair: Premium=STANDARD] 3
-D 14:35:32.0669540 NotifyOfCardGained: [name=Glaivezooka cardId=GVG_043 type=WEAPON] [CardFlair: Premium=STANDARD] 3
-D 14:35:32.0675820 NotifyOfCardGained: [name=Kezan Mystic cardId=GVG_074 type=MINION] [CardFlair: Premium=STANDARD] 3
-D 14:35:32.0681060 NotifyOfCardGained: [name=Lightbomb cardId=GVG_008 type=ABILITY] [CardFlair: Premium=GOLDEN] 2
-D 14:35:32.0686110 NotifyOfCardGained: [name=Seal of Light cardId=GVG_057 type=ABILITY] [CardFlair: Premium=STANDARD] 3
-D 14:35:32.0691240 NotifyOfCardGained: [name=Goblin Sapper cardId=GVG_095 type=MINION] [CardFlair: Premium=STANDARD] 3
-```
-
+Unfortunately, Achievements.log no longer logs card pack openings.
 
 ### Reading Power.log programmatically
 
