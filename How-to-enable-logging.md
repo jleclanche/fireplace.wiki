@@ -31,7 +31,8 @@ You're DONE! Now you're all set forever. Relaunch Hearthstone if you had it open
 
 * **Windows**:
 `C:\Program Files (x86)\Hearthstone\Logs\Power.log` (or just Program Files for 32 bit people)
-* **Mac**: `/Applications/Hearthstone/Logs/Power.log`
+* **macOS**: `/Applications/Hearthstone/Logs/Power.log`
+* **Android**: `/sdcard/Android/data/com.blizzard.wtcg.hearthstone/files/Logs`
 
 There are many other log files, but Power.log is the one that contains everything that happens in the game. This information is detailed enough to create a game replay ([Hearthstone Deck Tracker](https://hsdecktracker.net) does this, for example). For more technical information, check [HearthStone Game State Protocol](https://hearthsim.info/docs/gamestate-protocol/).
 
