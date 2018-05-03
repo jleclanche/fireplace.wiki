@@ -75,3 +75,10 @@ D 14:35:32.0681060 NotifyOfCardGained: [name=Lightbomb cardId=GVG_008 type=ABILI
 D 14:35:32.0686110 NotifyOfCardGained: [name=Seal of Light cardId=GVG_057 type=ABILITY] [CardFlair: Premium=STANDARD] 3
 D 14:35:32.0691240 NotifyOfCardGained: [name=Goblin Sapper cardId=GVG_095 type=MINION] [CardFlair: Premium=STANDARD] 3
 ```
+
+
+### Reading Power.log programmatically
+
+The Python HSLog library can read Power.log files and extract game state out of them: https://github.com/HearthSim/python-hslog
+
+The full gamestate protocol is explained here: https://hearthsim.info/docs/gamestate-protocol/
