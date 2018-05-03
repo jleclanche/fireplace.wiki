@@ -9,7 +9,7 @@ Create a `log.config` file in one of the two following folders:
 See Windows section or:
 * Create a `log.config` in the folder `WINEPREFIX/drive_c/users/YOURUSER/Local Settings/Application Data/Blizzard/Hearthstone`
 
-##### OS X
+##### macOS
 Create a `log.config` file in the folder `~/Library/Preferences/Blizzard/Hearthstone`
 
 ##### Android
