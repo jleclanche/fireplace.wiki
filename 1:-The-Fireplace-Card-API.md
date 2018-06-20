@@ -2,7 +2,7 @@ In the engine, Cards are Entities. They have tags (attributes), and various prop
 
 #### Static data
 
-Hearthstone entities — that is, every Game, Player and Card object — are publicly defined by their tags. The static tags are defined in the [CardXML data](https://github.com/jleclanche/fireplace/wiki/CardDefs.xml-enhancements).
+Hearthstone entities — that is, every Game, Player and Card object — are publicly defined by their tags. The static tags are defined in the [CardXML data](https://github.com/jleclanche/fireplace/wiki/CardDefs.xml).
 
 #### Card scripting
 
