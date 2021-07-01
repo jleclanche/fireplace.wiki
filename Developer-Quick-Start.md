@@ -6,7 +6,7 @@ Alternatively, you can use a [Docker image](https://hub.docker.com/r/tobias382/f
 
 1. Install Python 3.4 or above, as well as pip, and git. It's also generally useful to set up (and activate) a [venv](https://docs.python.org/3/library/venv.html) at this time.
 2. Clone the repository locally, e.g. `git clone https://github.com/jleclanche/fireplace.git`
-3. Install requirements: from the root of the repository `pip install -r requirements.txt`
+3. Install requirements: from the root of the repository `pip install .`
 4. Check that everything works: from `tests` directory, run `py.test` (alternatively use `python -m pytest`). A successful run looks like:
 
 ```
